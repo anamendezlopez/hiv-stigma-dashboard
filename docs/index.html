@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Country-level response counts for the HIV stigma study.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <title>HIV stigma study · Response monitor</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar wrap">
+    <a class="brand" href="./" aria-label="HIV stigma study home"><img src="icon.svg" width="40" height="40" alt=""><span>HIV STIGMA STUDY<small data-i18n="brandSub">Country response monitor</small></span></a>
+    <div class="top-actions"><span class="tag" data-i18n="aggregateTag">Aggregate data only</span><button id="language" class="language" type="button" aria-label="Cambiar a español">ES</button></div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow" data-i18n="eyebrow">SURVEY MONITORING</p><h1 id="page-title" data-i18n="title">Participation, at a glance.</h1><p class="subtitle" data-i18n="subtitle">Follow survey responses across participating countries.</p></div>
+      <div class="date-box"><span data-i18n="snapshot">Data snapshot</span><strong id="snapshot-date">—</strong><small id="freshness"></small></div>
+    </section>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="error" class="notice error" role="alert" hidden></div>
+    <div id="loading" class="loading" role="status" data-i18n="loading">Loading country counts…</div>
+    <div id="dashboard" hidden>
+      <section class="overview" aria-label="Study overview">
+        <article class="metric main-metric"><div class="metric-label" data-i18n="total">Total responses</div><strong id="total">—</strong><p data-i18n="totalNote">Across all countries in this snapshot</p><svg class="metric-art" width="155" height="80" viewBox="0 0 155 80" aria-hidden="true"><path d="M0 74H155M12 60V74M36 48V74M60 52V74M84 30V74M108 38V74M132 13V74"/><path class="line" d="M12 48L36 36L60 40L84 18L108 26L132 1"/></svg></article>
+        <article class="metric"><div class="metric-label" data-i18n="countries">Countries with responses</div><strong id="countries">—</strong><p data-i18n="countryNote">At least one eligible response</p></article>
+        <article class="metric definition"><div class="metric-label" data-i18n="definition">What is counted?</div><p id="counting-rule"></p><span class="mini-label" data-i18n="definitionNote">One record · one response</span></article>
+      </section>
+      <section class="country-section" aria-labelledby="country-heading">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="countryEyebrow">COUNTRY FOCUS</p><h2 id="country-heading" data-i18n="countryTitle">Your country, in view.</h2></div><div class="country-control"><label for="country" data-i18n="selectCountry">Select a country</label><select id="country"></select></div></div>
+        <div class="focus-panel"><div class="focus-name"><span class="country-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="11"/><ellipse cx="14" cy="14" rx="5" ry="11"/><path d="M3 14h22M5 8h18M5 20h18"/></svg></span><div><h3 id="focus-name">—</h3><span data-i18n="focusSub">Eligible survey responses</span></div></div><div class="focus-number"><strong id="focus-count">—</strong><span data-i18n="responses">responses</span></div></div>
+      </section>
+      <section class="directory" aria-labelledby="directory-title">
+        <div class="section-heading directory-heading"><div><h2 id="directory-title" data-i18n="directory">Country overview</h2><p data-i18n="directorySub">Select any country to see its response count above.</p></div><div class="table-controls"><label class="search"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg><span class="sr-only" data-i18n="search">Search countries</span><input id="search" type="search" autocomplete="off" placeholder="Search countries" data-i18n-placeholder="search"></label><label class="sort"><span class="sr-only" data-i18n="sortLabel">Sort countries</span><select id="sort"><option value="count" data-i18n="sortCount">Most responses</option><option value="name" data-i18n="sortName">Country A–Z</option></select></label></div></div>
+        <div class="table-scroll"><table><caption class="sr-only" data-i18n="tableCaption">Eligible response counts by country</caption><thead><tr><th scope="col" data-i18n="countryHeader">Country</th><th scope="col" class="bar-heading" data-i18n="volume">Response volume</th><th scope="col" class="number" data-i18n="responses">Responses</th></tr></thead><tbody id="country-rows"></tbody></table></div>
+        <p id="empty" class="empty" hidden data-i18n="empty">No countries match your search.</p><div class="table-footer"><span id="shown" role="status"></span><span data-i18n="barNote">Bar lengths are relative to the largest country count.</span></div>
+      </section>
+      <aside class="privacy"><span class="lock" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 22 24" fill="none"><rect x="3" y="10" width="16" height="12" rx="3"/><path d="M7 10V6a4 4 0 0 1 8 0v4M11 15v3"/></svg></span><div><h2 data-i18n="privacyTitle">Participation counts. Individual privacy.</h2><p data-i18n="privacyText">This dashboard contains country-level totals only. Individual records and survey answers are never included.</p></div></aside>
+    </div>
+    <footer><span>HIV STIGMA STUDY <span class="footer-dot">·</span> <span data-i18n="footer">Country focal point dashboard</span></span><a href="https://github.com/anamendezlopez/hiv-stigma-dashboard" target="_blank" rel="noopener noreferrer" data-i18n="source">About this dashboard</a></footer>
+  </main>
+</body>
+</html>

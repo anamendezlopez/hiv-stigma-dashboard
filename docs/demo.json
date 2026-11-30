@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "data_mode": "demo",
+  "snapshot_date": "2026-11-30",
+  "generated_at": "2026-11-30T00:00:00Z",
+  "include_partial": true,
+  "review_status": "reviewed",
+  "total_responses": 1957,
+  "countries_with_responses": 24,
+  "countries": [
+    {
+      "name": "Albania",
+      "responses": 24
+    },
+    {
+      "name": "Belgium",
+      "responses": 93
+    },
+    {
+      "name": "Croatia",
+      "responses": 46
+    },
+    {
+      "name": "Czechia",
+      "responses": 61
+    },
+    {
+      "name": "Denmark",
+      "responses": 38
+    },
+    {
+      "name": "Estonia",
+      "responses": 17
+    },
+    {
+      "name": "Finland",
+      "responses": 52
+    },
+    {
+      "name": "France",
+      "responses": 184
+    },
+    {
+      "name": "Germany",
+      "responses": 218
+    },
+    {
+      "name": "Greece",
+      "responses": 74
+    },
+    {
+      "name": "Ireland",
+      "responses": 67
+    },
+    {
+      "name": "Italy",
+      "responses": 143
+    },
+    {
+      "name": "Latvia",
+      "responses": 21
+    },
+    {
+      "name": "Lithuania",
+      "responses": 33
+    },
+    {
+      "name": "Malta",
+      "responses": 12
+    },
+    {
+      "name": "Netherlands",
+      "responses": 118
+    },
+    {
+      "name": "Norway",
+      "responses": 49
+    },
+    {
+      "name": "Poland",
+      "responses": 106
+    },
+    {
+      "name": "Portugal",
+      "responses": 85
+    },
+    {
+      "name": "Romania",
+      "responses": 57
+    },
+    {
+      "name": "Slovenia",
+      "responses": 28
+    },
+    {
+      "name": "Spain",
+      "responses": 196
+    },
+    {
+      "name": "Sweden",
+      "responses": 72
+    },
+    {
+      "name": "Switzerland",
+      "responses": 163
+    }
+  ]
+}

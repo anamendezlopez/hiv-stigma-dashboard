@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "data_mode": "live",
+  "snapshot_date": "2026-10-26",
+  "generated_at": "2026-11-30T19:19:36Z",
+  "include_partial": false,
+  "review_status": "reviewed",
+  "total_responses": 511,
+  "countries_with_responses": 4,
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "responses": 2
+    },
+    {
+      "name": "Belize",
+      "responses": 1
+    },
+    {
+      "name": "Switzerland",
+      "responses": 507
+    },
+    {
+      "name": "Turkmenistan",
+      "responses": 1
+    }
+  ]
+}
