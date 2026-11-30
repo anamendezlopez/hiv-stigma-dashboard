@@ -8,8 +8,8 @@
   <meta name="color-scheme" content="light">
   <title>HIV stigma study · Response monitor</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,14 +40,16 @@
           <div><p class="eyebrow" data-i18n="breakdownEyebrow">RESPONSE PROFILE</p><h2 id="breakdown-title" data-i18n="breakdownTitle">Who is responding?</h2><p id="breakdown-scope" class="breakdown-scope"></p></div>
           <p class="denominator-note" data-i18n="denominatorNote">Percentages use all included responses in the selected group. Missing answers are shown separately.</p>
         </div>
-        <div id="breakdown-grid" class="breakdown-grid"></div>
+        <div id="breakdown-grid" class="breakdown-grid">
+          <article id="country-overview" class="directory breakdown-card" aria-labelledby="directory-title">
+            <div class="section-heading directory-heading"><div><div class="country-overview-title"><h3 id="directory-title" data-i18n="directory">Country overview</h3><span class="question-tag" data-i18n="countryQuestion">Q3</span></div><p data-i18n="directorySub">Country of work (Q3). Select a country to update the breakdowns.</p></div><div class="table-controls"><label class="search"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg><span class="sr-only" data-i18n="search">Search countries</span><input id="search" type="search" autocomplete="off" placeholder="Search countries" data-i18n-placeholder="search"></label><label class="sort"><span class="sr-only" data-i18n="sortLabel">Sort countries</span><select id="sort"><option value="count" data-i18n="sortCount">Most responses</option><option value="name" data-i18n="sortName">Country A–Z</option></select></label></div></div>
+            <div class="table-scroll"><table><caption class="sr-only" data-i18n="tableCaption">Eligible response counts by country</caption><thead><tr><th scope="col" data-i18n="countryHeader">Country</th><th scope="col" class="bar-heading" data-i18n="volume">Response volume</th><th scope="col" class="number" data-i18n="responses">Responses</th></tr></thead><tbody id="country-rows"></tbody></table></div>
+            <p id="empty" class="empty" hidden data-i18n="empty">No countries match your search.</p><div class="table-footer"><span id="shown" role="status"></span><span data-i18n="barNote">Bar lengths are relative to the largest country count.</span></div>
+          </article>
+        </div>
         <p class="rounding-note" data-i18n="roundingNote">Percentages are displayed to one decimal place; rounding may affect their sum.</p>
       </section>
-      <section class="directory" aria-labelledby="directory-title">
-        <div class="section-heading directory-heading"><div><h2 id="directory-title" data-i18n="directory">Country overview</h2><p data-i18n="directorySub">Select any country to see its response count above.</p></div><div class="table-controls"><label class="search"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg><span class="sr-only" data-i18n="search">Search countries</span><input id="search" type="search" autocomplete="off" placeholder="Search countries" data-i18n-placeholder="search"></label><label class="sort"><span class="sr-only" data-i18n="sortLabel">Sort countries</span><select id="sort"><option value="count" data-i18n="sortCount">Most responses</option><option value="name" data-i18n="sortName">Country A–Z</option></select></label></div></div>
-        <div class="table-scroll"><table><caption class="sr-only" data-i18n="tableCaption">Eligible response counts by country</caption><thead><tr><th scope="col" data-i18n="countryHeader">Country</th><th scope="col" class="bar-heading" data-i18n="volume">Response volume</th><th scope="col" class="number" data-i18n="responses">Responses</th></tr></thead><tbody id="country-rows"></tbody></table></div>
-        <p id="empty" class="empty" hidden data-i18n="empty">No countries match your search.</p><div class="table-footer"><span id="shown" role="status"></span><span data-i18n="barNote">Bar lengths are relative to the largest country count.</span></div>
-      </section>
+
       <aside class="privacy"><span class="lock" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 22 24" fill="none"><rect x="3" y="10" width="16" height="12" rx="3"/><path d="M7 10V6a4 4 0 0 1 8 0v4M11 15v3"/></svg></span><div><h2 data-i18n="privacyTitle">Participation counts. Individual privacy.</h2><p data-i18n="privacyText">This dashboard contains country-level totals only. Individual records and survey answers are never included.</p></div></aside>
     </div>
     <footer><span>HIV STIGMA STUDY <span class="footer-dot">·</span> <span data-i18n="footer">Country focal point dashboard</span></span><a href="https://github.com/anamendezlopez/hiv-stigma-dashboard" target="_blank" rel="noopener noreferrer" data-i18n="source">About this dashboard</a></footer>

@@ -8,9 +8,9 @@ const TEXT = {
     countryNote: "At least one eligible response", definition: "What is counted?", definitionNote: "One record · one response",
     countryEyebrow: "COUNTRY FOCUS", countryTitle: "Your country, in view.", selectCountry: "Country of work (Q3)",
     focusSub: "Eligible survey responses", responses: "responses", directory: "Country overview",
-    directorySub: "Select any country to see its response count above.", search: "Search countries",
+    directorySub: "Country of work (Q3). Select a country to update the breakdowns.", countryQuestion: "Q3", search: "Search countries",
     sortLabel: "Sort countries", sortCount: "Most responses", sortName: "Country A–Z",
-    tableCaption: "Eligible response counts by country", countryHeader: "Country", volume: "Response volume",
+    tableCaption: "Eligible response counts by country", countryHeader: "Country of work", volume: "Response volume",
     empty: "No countries match your search.", barNote: "Bar lengths are relative to the largest country count.",
     privacyTitle: "Participation counts. Individual privacy.",
     privacyText: "This dashboard contains aggregate counts and percentages only. Individual records are never included.",
@@ -38,9 +38,9 @@ const TEXT = {
     countryNote: "Al menos una respuesta incluida", definition: "¿Qué se cuenta?", definitionNote: "Un registro · una respuesta",
     countryEyebrow: "CONSULTA POR PAÍS", countryTitle: "Tu país, en detalle.", selectCountry: "País donde trabajas (P3)",
     focusSub: "Respuestas incluidas en el recuento", responses: "respuestas", directory: "Resumen por país",
-    directorySub: "Selecciona un país para ver su recuento arriba.", search: "Buscar un país",
+    directorySub: "País donde trabajas (P3). Selecciona un país para actualizar los desgloses.", countryQuestion: "P3", search: "Buscar un país",
     sortLabel: "Ordenar países", sortCount: "Más respuestas", sortName: "País A–Z",
-    tableCaption: "Número de respuestas incluidas por país", countryHeader: "País", volume: "Volumen de respuestas",
+    tableCaption: "Número de respuestas incluidas por país", countryHeader: "País de trabajo", volume: "Volumen de respuestas",
     empty: "Ningún país coincide con tu búsqueda.", barNote: "Las barras son relativas al país con más respuestas.",
     privacyTitle: "Recuentos de participación. Privacidad individual.",
     privacyText: "Este dashboard solo contiene conteos y porcentajes agregados. No incluye registros individuales.",
@@ -68,13 +68,14 @@ let summary;
 let selected = "";
 let failed = false;
 const number = n => new Intl.NumberFormat(language).format(n);
+const countryOverview = $("country-overview");
 
 function exactKeys(object, keys) {
   return object && typeof object === "object" && !Array.isArray(object) &&
     Object.keys(object).length === keys.length && keys.every(key => Object.hasOwn(object, key));
 }
 
-const BREAKDOWN_KEYS = ["language", "gender", "role", "facility"];
+const BREAKDOWN_KEYS = ["gender", "role", "facility", "language"];
 function validateBreakdowns(breakdowns, denominator) {
   if (!exactKeys(breakdowns, BREAKDOWN_KEYS)) throw new Error("Unapproved breakdown");
   for (const key of BREAKDOWN_KEYS) {
@@ -163,6 +164,7 @@ function renderBreakdowns(country) {
   $("breakdown-scope").textContent = text.breakdownScope(name, number(count));
   const breakdowns = country ? country.breakdowns : summary.breakdowns;
   const fragment = document.createDocumentFragment();
+  if (countryOverview) fragment.append(countryOverview);
   if (!breakdowns) {
     const message = document.createElement("p");
     message.className = "breakdown-message";
