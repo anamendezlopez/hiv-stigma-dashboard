@@ -1,108 +1,4284 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "data_mode": "demo",
   "snapshot_date": "2026-11-30",
   "generated_at": "2026-11-30T00:00:00Z",
   "include_partial": true,
   "review_status": "reviewed",
+  "country_question": 3,
   "total_responses": 1957,
   "countries_with_responses": 24,
+  "breakdowns": {
+    "language": {
+      "denominator": 1957,
+      "categories": [
+        {
+          "category": "DE",
+          "count": 390,
+          "percentage": 19.9284619315278
+        },
+        {
+          "category": "EN",
+          "count": 655,
+          "percentage": 33.4695963208993
+        },
+        {
+          "category": "ES",
+          "count": 130,
+          "percentage": 6.64282064384262
+        },
+        {
+          "category": "FR",
+          "count": 522,
+          "percentage": 26.673479816045
+        },
+        {
+          "category": "IT",
+          "count": 130,
+          "percentage": 6.64282064384262
+        },
+        {
+          "category": "__missing__",
+          "count": 130,
+          "percentage": 6.64282064384262
+        }
+      ]
+    },
+    "gender": {
+      "denominator": 1957,
+      "categories": [
+        {
+          "category": "Female",
+          "count": 927,
+          "percentage": 47.3684210526316
+        },
+        {
+          "category": "Male",
+          "count": 721,
+          "percentage": 36.8421052631579
+        },
+        {
+          "category": "Non-binary",
+          "count": 103,
+          "percentage": 5.26315789473684
+        },
+        {
+          "category": "Prefer not to say",
+          "count": 103,
+          "percentage": 5.26315789473684
+        },
+        {
+          "category": "__missing__",
+          "count": 103,
+          "percentage": 5.26315789473684
+        }
+      ]
+    },
+    "role": {
+      "denominator": 1957,
+      "categories": [
+        {
+          "category": "Doctor",
+          "count": 390,
+          "percentage": 19.9284619315278
+        },
+        {
+          "category": "Nurse",
+          "count": 588,
+          "percentage": 30.0459887583035
+        },
+        {
+          "category": "Midwife",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Allied health professional",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Dental professional (dentist, dental assistant, hygienist)",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Social care/social work",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Fellow/Student/intern",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Management",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Administration (including receptionist)",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Other clinical",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "Other non-clinical",
+          "count": 98,
+          "percentage": 5.00766479305059
+        },
+        {
+          "category": "__missing__",
+          "count": 97,
+          "percentage": 4.95656617271334
+        }
+      ]
+    },
+    "facility": {
+      "denominator": 1957,
+      "categories": [
+        {
+          "category": "Hospital",
+          "count": 1207,
+          "percentage": 61.6760347470618
+        },
+        {
+          "category": "Primary care centre / GP clinic",
+          "count": 150,
+          "percentage": 7.66479305058763
+        },
+        {
+          "category": "Other clinic, medical office or health centre",
+          "count": 150,
+          "percentage": 7.66479305058763
+        },
+        {
+          "category": "Community centre / other community setting",
+          "count": 150,
+          "percentage": 7.66479305058763
+        },
+        {
+          "category": "Dental clinic",
+          "count": 150,
+          "percentage": 7.66479305058763
+        },
+        {
+          "category": "__missing__",
+          "count": 150,
+          "percentage": 7.66479305058763
+        }
+      ]
+    }
+  },
   "countries": [
     {
       "name": "Albania",
-      "responses": 24
+      "responses": 24,
+      "breakdowns": {
+        "language": {
+          "denominator": 24,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 3,
+              "percentage": 12.5
+            },
+            {
+              "category": "EN",
+              "count": 10,
+              "percentage": 41.6666666666667
+            },
+            {
+              "category": "ES",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "FR",
+              "count": 8,
+              "percentage": 33.3333333333333
+            },
+            {
+              "category": "IT",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.16666666666667
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 24,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 14,
+              "percentage": 58.3333333333333
+            },
+            {
+              "category": "Male",
+              "count": 7,
+              "percentage": 29.1666666666667
+            },
+            {
+              "category": "Non-binary",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.16666666666667
+            }
+          ]
+        },
+        "role": {
+          "denominator": 24,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 5,
+              "percentage": 20.8333333333333
+            },
+            {
+              "category": "Nurse",
+              "count": 7,
+              "percentage": 29.1666666666667
+            },
+            {
+              "category": "Midwife",
+              "count": 2,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Allied health professional",
+              "count": 2,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Social care/social work",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Management",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Other clinical",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.16666666666667
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 24,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 16,
+              "percentage": 66.6666666666667
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 2,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 2,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 2,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Dental clinic",
+              "count": 1,
+              "percentage": 4.16666666666667
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.16666666666667
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Belgium",
-      "responses": 93
+      "responses": 93,
+      "breakdowns": {
+        "language": {
+          "denominator": 93,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 21,
+              "percentage": 22.5806451612903
+            },
+            {
+              "category": "EN",
+              "count": 30,
+              "percentage": 32.258064516129
+            },
+            {
+              "category": "ES",
+              "count": 6,
+              "percentage": 6.45161290322581
+            },
+            {
+              "category": "FR",
+              "count": 24,
+              "percentage": 25.8064516129032
+            },
+            {
+              "category": "IT",
+              "count": 6,
+              "percentage": 6.45161290322581
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 6.45161290322581
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 93,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 43,
+              "percentage": 46.2365591397849
+            },
+            {
+              "category": "Male",
+              "count": 35,
+              "percentage": 37.6344086021505
+            },
+            {
+              "category": "Non-binary",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 5.37634408602151
+            }
+          ]
+        },
+        "role": {
+          "denominator": 93,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 17,
+              "percentage": 18.2795698924731
+            },
+            {
+              "category": "Nurse",
+              "count": 29,
+              "percentage": 31.1827956989247
+            },
+            {
+              "category": "Midwife",
+              "count": 4,
+              "percentage": 4.3010752688172
+            },
+            {
+              "category": "Allied health professional",
+              "count": 4,
+              "percentage": 4.3010752688172
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Social care/social work",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Management",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Other clinical",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 5,
+              "percentage": 5.37634408602151
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 4.3010752688172
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 93,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 56,
+              "percentage": 60.2150537634409
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 7,
+              "percentage": 7.52688172043011
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 7,
+              "percentage": 7.52688172043011
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 7,
+              "percentage": 7.52688172043011
+            },
+            {
+              "category": "Dental clinic",
+              "count": 8,
+              "percentage": 8.60215053763441
+            },
+            {
+              "category": "__missing__",
+              "count": 8,
+              "percentage": 8.60215053763441
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Croatia",
-      "responses": 46
+      "responses": 46,
+      "breakdowns": {
+        "language": {
+          "denominator": 46,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 9,
+              "percentage": 19.5652173913043
+            },
+            {
+              "category": "EN",
+              "count": 15,
+              "percentage": 32.6086956521739
+            },
+            {
+              "category": "ES",
+              "count": 4,
+              "percentage": 8.69565217391304
+            },
+            {
+              "category": "FR",
+              "count": 12,
+              "percentage": 26.0869565217391
+            },
+            {
+              "category": "IT",
+              "count": 3,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 6.52173913043478
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 46,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 24,
+              "percentage": 52.1739130434783
+            },
+            {
+              "category": "Male",
+              "count": 16,
+              "percentage": 34.7826086956522
+            },
+            {
+              "category": "Non-binary",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 4.34782608695652
+            }
+          ]
+        },
+        "role": {
+          "denominator": 46,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 11,
+              "percentage": 23.9130434782609
+            },
+            {
+              "category": "Nurse",
+              "count": 13,
+              "percentage": 28.2608695652174
+            },
+            {
+              "category": "Midwife",
+              "count": 3,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "Allied health professional",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Social care/social work",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Management",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Other clinical",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 2,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 6.52173913043478
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 46,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 31,
+              "percentage": 67.3913043478261
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 3,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 3,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 3,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "Dental clinic",
+              "count": 3,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 6.52173913043478
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Czechia",
-      "responses": 61
+      "responses": 61,
+      "breakdowns": {
+        "language": {
+          "denominator": 61,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 12,
+              "percentage": 19.672131147541
+            },
+            {
+              "category": "EN",
+              "count": 20,
+              "percentage": 32.7868852459016
+            },
+            {
+              "category": "ES",
+              "count": 4,
+              "percentage": 6.55737704918033
+            },
+            {
+              "category": "FR",
+              "count": 16,
+              "percentage": 26.2295081967213
+            },
+            {
+              "category": "IT",
+              "count": 5,
+              "percentage": 8.19672131147541
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 6.55737704918033
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 61,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 27,
+              "percentage": 44.2622950819672
+            },
+            {
+              "category": "Male",
+              "count": 25,
+              "percentage": 40.9836065573771
+            },
+            {
+              "category": "Non-binary",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 4.91803278688525
+            }
+          ]
+        },
+        "role": {
+          "denominator": 61,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 12,
+              "percentage": 19.672131147541
+            },
+            {
+              "category": "Nurse",
+              "count": 18,
+              "percentage": 29.5081967213115
+            },
+            {
+              "category": "Midwife",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Allied health professional",
+              "count": 4,
+              "percentage": 6.55737704918033
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Social care/social work",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Management",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Other clinical",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 3,
+              "percentage": 4.91803278688525
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 4.91803278688525
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 61,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 36,
+              "percentage": 59.0163934426229
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 5,
+              "percentage": 8.19672131147541
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 5,
+              "percentage": 8.19672131147541
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 5,
+              "percentage": 8.19672131147541
+            },
+            {
+              "category": "Dental clinic",
+              "count": 5,
+              "percentage": 8.19672131147541
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 8.19672131147541
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Denmark",
-      "responses": 38
+      "responses": 38,
+      "breakdowns": {
+        "language": {
+          "denominator": 38,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 6,
+              "percentage": 15.7894736842105
+            },
+            {
+              "category": "EN",
+              "count": 15,
+              "percentage": 39.4736842105263
+            },
+            {
+              "category": "ES",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "FR",
+              "count": 10,
+              "percentage": 26.3157894736842
+            },
+            {
+              "category": "IT",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 7.89473684210526
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 38,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 18,
+              "percentage": 47.3684210526316
+            },
+            {
+              "category": "Male",
+              "count": 14,
+              "percentage": 36.8421052631579
+            },
+            {
+              "category": "Non-binary",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 5.26315789473684
+            }
+          ]
+        },
+        "role": {
+          "denominator": 38,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 8,
+              "percentage": 21.0526315789474
+            },
+            {
+              "category": "Nurse",
+              "count": 12,
+              "percentage": 31.5789473684211
+            },
+            {
+              "category": "Midwife",
+              "count": 1,
+              "percentage": 2.63157894736842
+            },
+            {
+              "category": "Allied health professional",
+              "count": 1,
+              "percentage": 2.63157894736842
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Social care/social work",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Management",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Other clinical",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 2,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 5.26315789473684
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 38,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 23,
+              "percentage": 60.5263157894737
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 3,
+              "percentage": 7.89473684210526
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 3,
+              "percentage": 7.89473684210526
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 3,
+              "percentage": 7.89473684210526
+            },
+            {
+              "category": "Dental clinic",
+              "count": 3,
+              "percentage": 7.89473684210526
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 7.89473684210526
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Estonia",
-      "responses": 17
+      "responses": 17,
+      "breakdowns": {
+        "language": {
+          "denominator": 17,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 3,
+              "percentage": 17.6470588235294
+            },
+            {
+              "category": "EN",
+              "count": 5,
+              "percentage": 29.4117647058824
+            },
+            {
+              "category": "ES",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "FR",
+              "count": 6,
+              "percentage": 35.2941176470588
+            },
+            {
+              "category": "IT",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 5.88235294117647
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 17,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 9,
+              "percentage": 52.9411764705882
+            },
+            {
+              "category": "Male",
+              "count": 5,
+              "percentage": 29.4117647058824
+            },
+            {
+              "category": "Non-binary",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 5.88235294117647
+            }
+          ]
+        },
+        "role": {
+          "denominator": 17,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 3,
+              "percentage": 17.6470588235294
+            },
+            {
+              "category": "Nurse",
+              "count": 5,
+              "percentage": 29.4117647058824
+            },
+            {
+              "category": "Midwife",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Allied health professional",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Social care/social work",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Management",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Other clinical",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 17,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 12,
+              "percentage": 70.5882352941177
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "Dental clinic",
+              "count": 1,
+              "percentage": 5.88235294117647
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 5.88235294117647
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Finland",
-      "responses": 52
+      "responses": 52,
+      "breakdowns": {
+        "language": {
+          "denominator": 52,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 12,
+              "percentage": 23.0769230769231
+            },
+            {
+              "category": "EN",
+              "count": 16,
+              "percentage": 30.7692307692308
+            },
+            {
+              "category": "ES",
+              "count": 4,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "FR",
+              "count": 12,
+              "percentage": 23.0769230769231
+            },
+            {
+              "category": "IT",
+              "count": 4,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 7.69230769230769
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 52,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 26,
+              "percentage": 50
+            },
+            {
+              "category": "Male",
+              "count": 17,
+              "percentage": 32.6923076923077
+            },
+            {
+              "category": "Non-binary",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 5.76923076923077
+            }
+          ]
+        },
+        "role": {
+          "denominator": 52,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 9,
+              "percentage": 17.3076923076923
+            },
+            {
+              "category": "Nurse",
+              "count": 13,
+              "percentage": 25
+            },
+            {
+              "category": "Midwife",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Allied health professional",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Social care/social work",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Management",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Other clinical",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 3,
+              "percentage": 5.76923076923077
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 5.76923076923077
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 52,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 32,
+              "percentage": 61.5384615384615
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 4,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 4,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 4,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "Dental clinic",
+              "count": 4,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 7.69230769230769
+            }
+          ]
+        }
+      }
     },
     {
       "name": "France",
-      "responses": 184
+      "responses": 184,
+      "breakdowns": {
+        "language": {
+          "denominator": 184,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 36,
+              "percentage": 19.5652173913043
+            },
+            {
+              "category": "EN",
+              "count": 64,
+              "percentage": 34.7826086956522
+            },
+            {
+              "category": "ES",
+              "count": 12,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "FR",
+              "count": 48,
+              "percentage": 26.0869565217391
+            },
+            {
+              "category": "IT",
+              "count": 12,
+              "percentage": 6.52173913043478
+            },
+            {
+              "category": "__missing__",
+              "count": 12,
+              "percentage": 6.52173913043478
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 184,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 84,
+              "percentage": 45.6521739130435
+            },
+            {
+              "category": "Male",
+              "count": 70,
+              "percentage": 38.0434782608696
+            },
+            {
+              "category": "Non-binary",
+              "count": 10,
+              "percentage": 5.43478260869565
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 10,
+              "percentage": 5.43478260869565
+            },
+            {
+              "category": "__missing__",
+              "count": 10,
+              "percentage": 5.43478260869565
+            }
+          ]
+        },
+        "role": {
+          "denominator": 184,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 36,
+              "percentage": 19.5652173913043
+            },
+            {
+              "category": "Nurse",
+              "count": 58,
+              "percentage": 31.5217391304348
+            },
+            {
+              "category": "Midwife",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Allied health professional",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Social care/social work",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Management",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Other clinical",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 9,
+              "percentage": 4.89130434782609
+            },
+            {
+              "category": "__missing__",
+              "count": 9,
+              "percentage": 4.89130434782609
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 184,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 114,
+              "percentage": 61.9565217391304
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 14,
+              "percentage": 7.60869565217391
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 14,
+              "percentage": 7.60869565217391
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 14,
+              "percentage": 7.60869565217391
+            },
+            {
+              "category": "Dental clinic",
+              "count": 14,
+              "percentage": 7.60869565217391
+            },
+            {
+              "category": "__missing__",
+              "count": 14,
+              "percentage": 7.60869565217391
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Germany",
-      "responses": 218
+      "responses": 218,
+      "breakdowns": {
+        "language": {
+          "denominator": 218,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 45,
+              "percentage": 20.6422018348624
+            },
+            {
+              "category": "EN",
+              "count": 70,
+              "percentage": 32.1100917431193
+            },
+            {
+              "category": "ES",
+              "count": 15,
+              "percentage": 6.88073394495413
+            },
+            {
+              "category": "FR",
+              "count": 60,
+              "percentage": 27.5229357798165
+            },
+            {
+              "category": "IT",
+              "count": 14,
+              "percentage": 6.42201834862385
+            },
+            {
+              "category": "__missing__",
+              "count": 14,
+              "percentage": 6.42201834862385
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 218,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 106,
+              "percentage": 48.6238532110092
+            },
+            {
+              "category": "Male",
+              "count": 79,
+              "percentage": 36.2385321100917
+            },
+            {
+              "category": "Non-binary",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "__missing__",
+              "count": 11,
+              "percentage": 5.04587155963303
+            }
+          ]
+        },
+        "role": {
+          "denominator": 218,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 44,
+              "percentage": 20.1834862385321
+            },
+            {
+              "category": "Nurse",
+              "count": 64,
+              "percentage": 29.3577981651376
+            },
+            {
+              "category": "Midwife",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Allied health professional",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Social care/social work",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Management",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Other clinical",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 11,
+              "percentage": 5.04587155963303
+            },
+            {
+              "category": "__missing__",
+              "count": 11,
+              "percentage": 5.04587155963303
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 218,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 133,
+              "percentage": 61.0091743119266
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 17,
+              "percentage": 7.79816513761468
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 17,
+              "percentage": 7.79816513761468
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 17,
+              "percentage": 7.79816513761468
+            },
+            {
+              "category": "Dental clinic",
+              "count": 17,
+              "percentage": 7.79816513761468
+            },
+            {
+              "category": "__missing__",
+              "count": 17,
+              "percentage": 7.79816513761468
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Greece",
-      "responses": 74
+      "responses": 74,
+      "breakdowns": {
+        "language": {
+          "denominator": 74,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 15,
+              "percentage": 20.2702702702703
+            },
+            {
+              "category": "EN",
+              "count": 25,
+              "percentage": 33.7837837837838
+            },
+            {
+              "category": "ES",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "FR",
+              "count": 20,
+              "percentage": 27.027027027027
+            },
+            {
+              "category": "IT",
+              "count": 5,
+              "percentage": 6.75675675675676
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 6.75675675675676
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 74,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 36,
+              "percentage": 48.6486486486486
+            },
+            {
+              "category": "Male",
+              "count": 26,
+              "percentage": 35.1351351351351
+            },
+            {
+              "category": "Non-binary",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 5.40540540540541
+            }
+          ]
+        },
+        "role": {
+          "denominator": 74,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 16,
+              "percentage": 21.6216216216216
+            },
+            {
+              "category": "Nurse",
+              "count": 22,
+              "percentage": 29.7297297297297
+            },
+            {
+              "category": "Midwife",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "Allied health professional",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "Social care/social work",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 4,
+              "percentage": 5.40540540540541
+            },
+            {
+              "category": "Management",
+              "count": 3,
+              "percentage": 4.05405405405405
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 3,
+              "percentage": 4.05405405405405
+            },
+            {
+              "category": "Other clinical",
+              "count": 3,
+              "percentage": 4.05405405405405
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 3,
+              "percentage": 4.05405405405405
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 5.40540540540541
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 74,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 44,
+              "percentage": 59.4594594594595
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 6,
+              "percentage": 8.10810810810811
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 6,
+              "percentage": 8.10810810810811
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 6,
+              "percentage": 8.10810810810811
+            },
+            {
+              "category": "Dental clinic",
+              "count": 6,
+              "percentage": 8.10810810810811
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 8.10810810810811
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Ireland",
-      "responses": 67
+      "responses": 67,
+      "breakdowns": {
+        "language": {
+          "denominator": 67,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 12,
+              "percentage": 17.910447761194
+            },
+            {
+              "category": "EN",
+              "count": 24,
+              "percentage": 35.8208955223881
+            },
+            {
+              "category": "ES",
+              "count": 5,
+              "percentage": 7.46268656716418
+            },
+            {
+              "category": "FR",
+              "count": 16,
+              "percentage": 23.8805970149254
+            },
+            {
+              "category": "IT",
+              "count": 5,
+              "percentage": 7.46268656716418
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 7.46268656716418
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 67,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 27,
+              "percentage": 40.2985074626866
+            },
+            {
+              "category": "Male",
+              "count": 28,
+              "percentage": 41.7910447761194
+            },
+            {
+              "category": "Non-binary",
+              "count": 4,
+              "percentage": 5.97014925373134
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 4,
+              "percentage": 5.97014925373134
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 5.97014925373134
+            }
+          ]
+        },
+        "role": {
+          "denominator": 67,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 12,
+              "percentage": 17.910447761194
+            },
+            {
+              "category": "Nurse",
+              "count": 21,
+              "percentage": 31.3432835820896
+            },
+            {
+              "category": "Midwife",
+              "count": 3,
+              "percentage": 4.47761194029851
+            },
+            {
+              "category": "Allied health professional",
+              "count": 3,
+              "percentage": 4.47761194029851
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 3,
+              "percentage": 4.47761194029851
+            },
+            {
+              "category": "Social care/social work",
+              "count": 3,
+              "percentage": 4.47761194029851
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 3,
+              "percentage": 4.47761194029851
+            },
+            {
+              "category": "Management",
+              "count": 4,
+              "percentage": 5.97014925373134
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 4,
+              "percentage": 5.97014925373134
+            },
+            {
+              "category": "Other clinical",
+              "count": 4,
+              "percentage": 5.97014925373134
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 4,
+              "percentage": 5.97014925373134
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 4.47761194029851
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 67,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 42,
+              "percentage": 62.6865671641791
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 5,
+              "percentage": 7.46268656716418
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 5,
+              "percentage": 7.46268656716418
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 5,
+              "percentage": 7.46268656716418
+            },
+            {
+              "category": "Dental clinic",
+              "count": 5,
+              "percentage": 7.46268656716418
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 7.46268656716418
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Italy",
-      "responses": 143
+      "responses": 143,
+      "breakdowns": {
+        "language": {
+          "denominator": 143,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 30,
+              "percentage": 20.979020979021
+            },
+            {
+              "category": "EN",
+              "count": 46,
+              "percentage": 32.1678321678322
+            },
+            {
+              "category": "ES",
+              "count": 9,
+              "percentage": 6.29370629370629
+            },
+            {
+              "category": "FR",
+              "count": 40,
+              "percentage": 27.972027972028
+            },
+            {
+              "category": "IT",
+              "count": 9,
+              "percentage": 6.29370629370629
+            },
+            {
+              "category": "__missing__",
+              "count": 9,
+              "percentage": 6.29370629370629
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 143,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 72,
+              "percentage": 50.3496503496503
+            },
+            {
+              "category": "Male",
+              "count": 50,
+              "percentage": 34.965034965035
+            },
+            {
+              "category": "Non-binary",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "__missing__",
+              "count": 7,
+              "percentage": 4.89510489510489
+            }
+          ]
+        },
+        "role": {
+          "denominator": 143,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 29,
+              "percentage": 20.2797202797203
+            },
+            {
+              "category": "Nurse",
+              "count": 44,
+              "percentage": 30.7692307692308
+            },
+            {
+              "category": "Midwife",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Allied health professional",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Social care/social work",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Management",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Other clinical",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 7,
+              "percentage": 4.89510489510489
+            },
+            {
+              "category": "__missing__",
+              "count": 7,
+              "percentage": 4.89510489510489
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 143,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 88,
+              "percentage": 61.5384615384615
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 11,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 11,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 11,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "Dental clinic",
+              "count": 11,
+              "percentage": 7.69230769230769
+            },
+            {
+              "category": "__missing__",
+              "count": 11,
+              "percentage": 7.69230769230769
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Latvia",
-      "responses": 21
+      "responses": 21,
+      "breakdowns": {
+        "language": {
+          "denominator": 21,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 3,
+              "percentage": 14.2857142857143
+            },
+            {
+              "category": "EN",
+              "count": 8,
+              "percentage": 38.0952380952381
+            },
+            {
+              "category": "ES",
+              "count": 2,
+              "percentage": 9.52380952380952
+            },
+            {
+              "category": "FR",
+              "count": 4,
+              "percentage": 19.047619047619
+            },
+            {
+              "category": "IT",
+              "count": 2,
+              "percentage": 9.52380952380952
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 9.52380952380952
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 21,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 9,
+              "percentage": 42.8571428571429
+            },
+            {
+              "category": "Male",
+              "count": 9,
+              "percentage": 42.8571428571429
+            },
+            {
+              "category": "Non-binary",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.76190476190476
+            }
+          ]
+        },
+        "role": {
+          "denominator": 21,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 5,
+              "percentage": 23.8095238095238
+            },
+            {
+              "category": "Nurse",
+              "count": 6,
+              "percentage": 28.5714285714286
+            },
+            {
+              "category": "Midwife",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Allied health professional",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Social care/social work",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Management",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Other clinical",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.76190476190476
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 21,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 13,
+              "percentage": 61.9047619047619
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 2,
+              "percentage": 9.52380952380952
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 2,
+              "percentage": 9.52380952380952
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 2,
+              "percentage": 9.52380952380952
+            },
+            {
+              "category": "Dental clinic",
+              "count": 1,
+              "percentage": 4.76190476190476
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 4.76190476190476
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Lithuania",
-      "responses": 33
+      "responses": 33,
+      "breakdowns": {
+        "language": {
+          "denominator": 33,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 6,
+              "percentage": 18.1818181818182
+            },
+            {
+              "category": "EN",
+              "count": 12,
+              "percentage": 36.3636363636364
+            },
+            {
+              "category": "ES",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "FR",
+              "count": 9,
+              "percentage": 27.2727272727273
+            },
+            {
+              "category": "IT",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 6.06060606060606
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 33,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 16,
+              "percentage": 48.4848484848485
+            },
+            {
+              "category": "Male",
+              "count": 11,
+              "percentage": 33.3333333333333
+            },
+            {
+              "category": "Non-binary",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 6.06060606060606
+            }
+          ]
+        },
+        "role": {
+          "denominator": 33,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 6,
+              "percentage": 18.1818181818182
+            },
+            {
+              "category": "Nurse",
+              "count": 7,
+              "percentage": 21.2121212121212
+            },
+            {
+              "category": "Midwife",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Allied health professional",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Social care/social work",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Management",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Other clinical",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 6.06060606060606
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 33,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 21,
+              "percentage": 63.6363636363636
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 2,
+              "percentage": 6.06060606060606
+            },
+            {
+              "category": "Dental clinic",
+              "count": 3,
+              "percentage": 9.09090909090909
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 9.09090909090909
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Malta",
-      "responses": 12
+      "responses": 12,
+      "breakdowns": {
+        "language": {
+          "denominator": 12,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 3,
+              "percentage": 25
+            },
+            {
+              "category": "EN",
+              "count": 3,
+              "percentage": 25
+            },
+            {
+              "category": "ES",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "FR",
+              "count": 3,
+              "percentage": 25
+            },
+            {
+              "category": "IT",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 8.33333333333333
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 12,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 2,
+              "percentage": 16.6666666666667
+            },
+            {
+              "category": "Male",
+              "count": 7,
+              "percentage": 58.3333333333333
+            },
+            {
+              "category": "Non-binary",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 8.33333333333333
+            }
+          ]
+        },
+        "role": {
+          "denominator": 12,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 4,
+              "percentage": 33.3333333333333
+            },
+            {
+              "category": "Nurse",
+              "count": 6,
+              "percentage": 50
+            },
+            {
+              "category": "Midwife",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Allied health professional",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Social care/social work",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Management",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Other clinical",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 8.33333333333333
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 12,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 7,
+              "percentage": 58.3333333333333
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Dental clinic",
+              "count": 1,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 8.33333333333333
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Netherlands",
-      "responses": 118
+      "responses": 118,
+      "breakdowns": {
+        "language": {
+          "denominator": 118,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 24,
+              "percentage": 20.3389830508475
+            },
+            {
+              "category": "EN",
+              "count": 38,
+              "percentage": 32.2033898305085
+            },
+            {
+              "category": "ES",
+              "count": 8,
+              "percentage": 6.77966101694915
+            },
+            {
+              "category": "FR",
+              "count": 32,
+              "percentage": 27.1186440677966
+            },
+            {
+              "category": "IT",
+              "count": 8,
+              "percentage": 6.77966101694915
+            },
+            {
+              "category": "__missing__",
+              "count": 8,
+              "percentage": 6.77966101694915
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 118,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 58,
+              "percentage": 49.1525423728814
+            },
+            {
+              "category": "Male",
+              "count": 42,
+              "percentage": 35.5932203389831
+            },
+            {
+              "category": "Non-binary",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 5.08474576271186
+            }
+          ]
+        },
+        "role": {
+          "denominator": 118,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 24,
+              "percentage": 20.3389830508475
+            },
+            {
+              "category": "Nurse",
+              "count": 35,
+              "percentage": 29.6610169491525
+            },
+            {
+              "category": "Midwife",
+              "count": 5,
+              "percentage": 4.23728813559322
+            },
+            {
+              "category": "Allied health professional",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Social care/social work",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Management",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Other clinical",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 6,
+              "percentage": 5.08474576271186
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 5.08474576271186
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 118,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 73,
+              "percentage": 61.864406779661
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 9,
+              "percentage": 7.6271186440678
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 9,
+              "percentage": 7.6271186440678
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 9,
+              "percentage": 7.6271186440678
+            },
+            {
+              "category": "Dental clinic",
+              "count": 9,
+              "percentage": 7.6271186440678
+            },
+            {
+              "category": "__missing__",
+              "count": 9,
+              "percentage": 7.6271186440678
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Norway",
-      "responses": 49
+      "responses": 49,
+      "breakdowns": {
+        "language": {
+          "denominator": 49,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 9,
+              "percentage": 18.3673469387755
+            },
+            {
+              "category": "EN",
+              "count": 19,
+              "percentage": 38.7755102040816
+            },
+            {
+              "category": "ES",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "FR",
+              "count": 12,
+              "percentage": 24.4897959183673
+            },
+            {
+              "category": "IT",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 6.12244897959184
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 49,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 23,
+              "percentage": 46.9387755102041
+            },
+            {
+              "category": "Male",
+              "count": 20,
+              "percentage": 40.8163265306122
+            },
+            {
+              "category": "Non-binary",
+              "count": 2,
+              "percentage": 4.08163265306122
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 2,
+              "percentage": 4.08163265306122
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 4.08163265306122
+            }
+          ]
+        },
+        "role": {
+          "denominator": 49,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 8,
+              "percentage": 16.3265306122449
+            },
+            {
+              "category": "Nurse",
+              "count": 13,
+              "percentage": 26.530612244898
+            },
+            {
+              "category": "Midwife",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Allied health professional",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Social care/social work",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Management",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Other clinical",
+              "count": 3,
+              "percentage": 6.12244897959184
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 2,
+              "percentage": 4.08163265306122
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 4.08163265306122
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 49,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 29,
+              "percentage": 59.1836734693878
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 4,
+              "percentage": 8.16326530612245
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 4,
+              "percentage": 8.16326530612245
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 4,
+              "percentage": 8.16326530612245
+            },
+            {
+              "category": "Dental clinic",
+              "count": 4,
+              "percentage": 8.16326530612245
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 8.16326530612245
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Poland",
-      "responses": 106
+      "responses": 106,
+      "breakdowns": {
+        "language": {
+          "denominator": 106,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 21,
+              "percentage": 19.811320754717
+            },
+            {
+              "category": "EN",
+              "count": 35,
+              "percentage": 33.0188679245283
+            },
+            {
+              "category": "ES",
+              "count": 7,
+              "percentage": 6.60377358490566
+            },
+            {
+              "category": "FR",
+              "count": 29,
+              "percentage": 27.3584905660377
+            },
+            {
+              "category": "IT",
+              "count": 7,
+              "percentage": 6.60377358490566
+            },
+            {
+              "category": "__missing__",
+              "count": 7,
+              "percentage": 6.60377358490566
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 106,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 52,
+              "percentage": 49.0566037735849
+            },
+            {
+              "category": "Male",
+              "count": 36,
+              "percentage": 33.9622641509434
+            },
+            {
+              "category": "Non-binary",
+              "count": 6,
+              "percentage": 5.66037735849057
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 6,
+              "percentage": 5.66037735849057
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 5.66037735849057
+            }
+          ]
+        },
+        "role": {
+          "denominator": 106,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 20,
+              "percentage": 18.8679245283019
+            },
+            {
+              "category": "Nurse",
+              "count": 35,
+              "percentage": 33.0188679245283
+            },
+            {
+              "category": "Midwife",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Allied health professional",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Social care/social work",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Management",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Other clinical",
+              "count": 5,
+              "percentage": 4.71698113207547
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 6,
+              "percentage": 5.66037735849057
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 4.71698113207547
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 106,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 66,
+              "percentage": 62.2641509433962
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 8,
+              "percentage": 7.54716981132075
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 8,
+              "percentage": 7.54716981132075
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 8,
+              "percentage": 7.54716981132075
+            },
+            {
+              "category": "Dental clinic",
+              "count": 8,
+              "percentage": 7.54716981132075
+            },
+            {
+              "category": "__missing__",
+              "count": 8,
+              "percentage": 7.54716981132075
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Portugal",
-      "responses": 85
+      "responses": 85,
+      "breakdowns": {
+        "language": {
+          "denominator": 85,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 18,
+              "percentage": 21.1764705882353
+            },
+            {
+              "category": "EN",
+              "count": 26,
+              "percentage": 30.5882352941176
+            },
+            {
+              "category": "ES",
+              "count": 6,
+              "percentage": 7.05882352941176
+            },
+            {
+              "category": "FR",
+              "count": 23,
+              "percentage": 27.0588235294118
+            },
+            {
+              "category": "IT",
+              "count": 6,
+              "percentage": 7.05882352941176
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 7.05882352941176
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 85,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 38,
+              "percentage": 44.7058823529412
+            },
+            {
+              "category": "Male",
+              "count": 35,
+              "percentage": 41.1764705882353
+            },
+            {
+              "category": "Non-binary",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 4.70588235294118
+            }
+          ]
+        },
+        "role": {
+          "denominator": 85,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 20,
+              "percentage": 23.5294117647059
+            },
+            {
+              "category": "Nurse",
+              "count": 24,
+              "percentage": 28.2352941176471
+            },
+            {
+              "category": "Midwife",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Allied health professional",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Social care/social work",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Management",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Other clinical",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 4,
+              "percentage": 4.70588235294118
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 5.88235294117647
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 85,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 52,
+              "percentage": 61.1764705882353
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 7,
+              "percentage": 8.23529411764706
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 7,
+              "percentage": 8.23529411764706
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 7,
+              "percentage": 8.23529411764706
+            },
+            {
+              "category": "Dental clinic",
+              "count": 6,
+              "percentage": 7.05882352941176
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 7.05882352941176
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Romania",
-      "responses": 57
+      "responses": 57,
+      "breakdowns": {
+        "language": {
+          "denominator": 57,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 12,
+              "percentage": 21.0526315789474
+            },
+            {
+              "category": "EN",
+              "count": 19,
+              "percentage": 33.3333333333333
+            },
+            {
+              "category": "ES",
+              "count": 4,
+              "percentage": 7.01754385964912
+            },
+            {
+              "category": "FR",
+              "count": 16,
+              "percentage": 28.0701754385965
+            },
+            {
+              "category": "IT",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 5.26315789473684
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 57,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 27,
+              "percentage": 47.3684210526316
+            },
+            {
+              "category": "Male",
+              "count": 21,
+              "percentage": 36.8421052631579
+            },
+            {
+              "category": "Non-binary",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 5.26315789473684
+            }
+          ]
+        },
+        "role": {
+          "denominator": 57,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 10,
+              "percentage": 17.5438596491228
+            },
+            {
+              "category": "Nurse",
+              "count": 18,
+              "percentage": 31.5789473684211
+            },
+            {
+              "category": "Midwife",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Allied health professional",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Social care/social work",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Management",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Other clinical",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 3,
+              "percentage": 5.26315789473684
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 3.50877192982456
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 57,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 35,
+              "percentage": 61.4035087719298
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 4,
+              "percentage": 7.01754385964912
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 4,
+              "percentage": 7.01754385964912
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 4,
+              "percentage": 7.01754385964912
+            },
+            {
+              "category": "Dental clinic",
+              "count": 5,
+              "percentage": 8.7719298245614
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 8.7719298245614
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Slovenia",
-      "responses": 28
+      "responses": 28,
+      "breakdowns": {
+        "language": {
+          "denominator": 28,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 5,
+              "percentage": 17.8571428571429
+            },
+            {
+              "category": "EN",
+              "count": 10,
+              "percentage": 35.7142857142857
+            },
+            {
+              "category": "ES",
+              "count": 1,
+              "percentage": 3.57142857142857
+            },
+            {
+              "category": "FR",
+              "count": 8,
+              "percentage": 28.5714285714286
+            },
+            {
+              "category": "IT",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 7.14285714285714
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 28,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 15,
+              "percentage": 53.5714285714286
+            },
+            {
+              "category": "Male",
+              "count": 7,
+              "percentage": 25
+            },
+            {
+              "category": "Non-binary",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 7.14285714285714
+            }
+          ]
+        },
+        "role": {
+          "denominator": 28,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 6,
+              "percentage": 21.4285714285714
+            },
+            {
+              "category": "Nurse",
+              "count": 7,
+              "percentage": 25
+            },
+            {
+              "category": "Midwife",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Allied health professional",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Social care/social work",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 1,
+              "percentage": 3.57142857142857
+            },
+            {
+              "category": "Management",
+              "count": 1,
+              "percentage": 3.57142857142857
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 1,
+              "percentage": 3.57142857142857
+            },
+            {
+              "category": "Other clinical",
+              "count": 1,
+              "percentage": 3.57142857142857
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 1,
+              "percentage": 3.57142857142857
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 7.14285714285714
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 28,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 18,
+              "percentage": 64.2857142857143
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "Dental clinic",
+              "count": 2,
+              "percentage": 7.14285714285714
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 7.14285714285714
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Spain",
-      "responses": 196
+      "responses": 196,
+      "breakdowns": {
+        "language": {
+          "denominator": 196,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 40,
+              "percentage": 20.4081632653061
+            },
+            {
+              "category": "EN",
+              "count": 65,
+              "percentage": 33.1632653061224
+            },
+            {
+              "category": "ES",
+              "count": 13,
+              "percentage": 6.63265306122449
+            },
+            {
+              "category": "FR",
+              "count": 52,
+              "percentage": 26.530612244898
+            },
+            {
+              "category": "IT",
+              "count": 13,
+              "percentage": 6.63265306122449
+            },
+            {
+              "category": "__missing__",
+              "count": 13,
+              "percentage": 6.63265306122449
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 196,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 93,
+              "percentage": 47.4489795918367
+            },
+            {
+              "category": "Male",
+              "count": 73,
+              "percentage": 37.2448979591837
+            },
+            {
+              "category": "Non-binary",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "__missing__",
+              "count": 10,
+              "percentage": 5.10204081632653
+            }
+          ]
+        },
+        "role": {
+          "denominator": 196,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 40,
+              "percentage": 20.4081632653061
+            },
+            {
+              "category": "Nurse",
+              "count": 60,
+              "percentage": 30.6122448979592
+            },
+            {
+              "category": "Midwife",
+              "count": 9,
+              "percentage": 4.59183673469388
+            },
+            {
+              "category": "Allied health professional",
+              "count": 9,
+              "percentage": 4.59183673469388
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 9,
+              "percentage": 4.59183673469388
+            },
+            {
+              "category": "Social care/social work",
+              "count": 9,
+              "percentage": 4.59183673469388
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "Management",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "Other clinical",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 10,
+              "percentage": 5.10204081632653
+            },
+            {
+              "category": "__missing__",
+              "count": 10,
+              "percentage": 5.10204081632653
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 196,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 121,
+              "percentage": 61.734693877551
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 15,
+              "percentage": 7.6530612244898
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 15,
+              "percentage": 7.6530612244898
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 15,
+              "percentage": 7.6530612244898
+            },
+            {
+              "category": "Dental clinic",
+              "count": 15,
+              "percentage": 7.6530612244898
+            },
+            {
+              "category": "__missing__",
+              "count": 15,
+              "percentage": 7.6530612244898
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Sweden",
-      "responses": 72
+      "responses": 72,
+      "breakdowns": {
+        "language": {
+          "denominator": 72,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 12,
+              "percentage": 16.6666666666667
+            },
+            {
+              "category": "EN",
+              "count": 25,
+              "percentage": 34.7222222222222
+            },
+            {
+              "category": "ES",
+              "count": 5,
+              "percentage": 6.94444444444444
+            },
+            {
+              "category": "FR",
+              "count": 20,
+              "percentage": 27.7777777777778
+            },
+            {
+              "category": "IT",
+              "count": 5,
+              "percentage": 6.94444444444444
+            },
+            {
+              "category": "__missing__",
+              "count": 5,
+              "percentage": 6.94444444444444
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 72,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 35,
+              "percentage": 48.6111111111111
+            },
+            {
+              "category": "Male",
+              "count": 25,
+              "percentage": 34.7222222222222
+            },
+            {
+              "category": "Non-binary",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 5.55555555555556
+            }
+          ]
+        },
+        "role": {
+          "denominator": 72,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 12,
+              "percentage": 16.6666666666667
+            },
+            {
+              "category": "Nurse",
+              "count": 21,
+              "percentage": 29.1666666666667
+            },
+            {
+              "category": "Midwife",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Allied health professional",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Social care/social work",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Management",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Other clinical",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 4,
+              "percentage": 5.55555555555556
+            },
+            {
+              "category": "__missing__",
+              "count": 3,
+              "percentage": 4.16666666666667
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 72,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 42,
+              "percentage": 58.3333333333333
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 6,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 6,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 6,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "Dental clinic",
+              "count": 6,
+              "percentage": 8.33333333333333
+            },
+            {
+              "category": "__missing__",
+              "count": 6,
+              "percentage": 8.33333333333333
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Switzerland",
-      "responses": 163
+      "responses": 163,
+      "breakdowns": {
+        "language": {
+          "denominator": 163,
+          "categories": [
+            {
+              "category": "DE",
+              "count": 33,
+              "percentage": 20.2453987730061
+            },
+            {
+              "category": "EN",
+              "count": 55,
+              "percentage": 33.7423312883436
+            },
+            {
+              "category": "ES",
+              "count": 11,
+              "percentage": 6.74846625766871
+            },
+            {
+              "category": "FR",
+              "count": 42,
+              "percentage": 25.7668711656442
+            },
+            {
+              "category": "IT",
+              "count": 11,
+              "percentage": 6.74846625766871
+            },
+            {
+              "category": "__missing__",
+              "count": 11,
+              "percentage": 6.74846625766871
+            }
+          ]
+        },
+        "gender": {
+          "denominator": 163,
+          "categories": [
+            {
+              "category": "Female",
+              "count": 73,
+              "percentage": 44.7852760736196
+            },
+            {
+              "category": "Male",
+              "count": 63,
+              "percentage": 38.6503067484663
+            },
+            {
+              "category": "Non-binary",
+              "count": 9,
+              "percentage": 5.52147239263804
+            },
+            {
+              "category": "Prefer not to say",
+              "count": 9,
+              "percentage": 5.52147239263804
+            },
+            {
+              "category": "__missing__",
+              "count": 9,
+              "percentage": 5.52147239263804
+            }
+          ]
+        },
+        "role": {
+          "denominator": 163,
+          "categories": [
+            {
+              "category": "Doctor",
+              "count": 33,
+              "percentage": 20.2453987730061
+            },
+            {
+              "category": "Nurse",
+              "count": 50,
+              "percentage": 30.6748466257669
+            },
+            {
+              "category": "Midwife",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Allied health professional",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Dental professional (dentist, dental assistant, hygienist)",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Social care/social work",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Fellow/Student/intern",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Management",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Administration (including receptionist)",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Other clinical",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "Other non-clinical",
+              "count": 8,
+              "percentage": 4.9079754601227
+            },
+            {
+              "category": "__missing__",
+              "count": 8,
+              "percentage": 4.9079754601227
+            }
+          ]
+        },
+        "facility": {
+          "denominator": 163,
+          "categories": [
+            {
+              "category": "Hospital",
+              "count": 103,
+              "percentage": 63.1901840490798
+            },
+            {
+              "category": "Primary care centre / GP clinic",
+              "count": 12,
+              "percentage": 7.36196319018405
+            },
+            {
+              "category": "Other clinic, medical office or health centre",
+              "count": 12,
+              "percentage": 7.36196319018405
+            },
+            {
+              "category": "Community centre / other community setting",
+              "count": 12,
+              "percentage": 7.36196319018405
+            },
+            {
+              "category": "Dental clinic",
+              "count": 12,
+              "percentage": 7.36196319018405
+            },
+            {
+              "category": "__missing__",
+              "count": 12,
+              "percentage": 7.36196319018405
+            }
+          ]
+        }
+      }
     }
   ]
 }

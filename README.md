@@ -1,6 +1,6 @@
 # HIV stigma study · Country response monitor
 
-A bilingual (English/Spanish) dashboard for country focal points to monitor survey participation. An R script processes a REDCap **Labels CSV locally** and exports only country-level response counts. The browser never receives individual records.
+A bilingual (English/Spanish) dashboard for country focal points to monitor survey participation. An R script processes a REDCap **Labels CSV locally** and exports approved aggregate counts and percentages. The browser never receives individual records.
 
 **This public repository contains code, a fictional demonstration and an approved country-level count snapshot. It contains no individual participant records or survey answers.**
 
@@ -14,12 +14,17 @@ To enable publication: repository **Settings → Pages → Build and deployment 
 
 - Total eligible responses and number of countries with responses.
 - Country selector, searchable country table and count-based sorting.
+- Country means **Q3, country where the participant works**, not Q4, country of birth.
+- Counts and percentages for questionnaire language (unnamed column BN/66), gender (Q2), current role (Q5) and type of health facility (Q6).
+- The four breakdowns update for the selected country and for **All countries**.
 - Explicit export date and counting rule; manual updates with R.
 - Optional country roster to show countries with zero responses.
 - Responsive layout, keyboard access and English/Spanish interface.
 - No individual records or data download feature.
 
-Demographic variables and percentages are intentionally absent until the study coordinator specifies the variables, denominators and disclosure rules.
+Percentages use all included respondents in the selected group as the denominator, including an explicit **No response** category. The all-country distributions are calculated from all eligible records, not by averaging country percentages. Stored percentages retain precision; the interface displays one decimal place. Category counts sum to the group total; displayed percentages may differ slightly from 100% due to rounding.
+
+The coordinator explicitly selected publication of all exact aggregate counts, including cells smaller than five. No small-cell suppression is applied. These are separate marginal tables; the dashboard offers no cross-tabulation between demographic variables. This choice is not a certification of anonymisation or GDPR compliance.
 
 ## Try the fictional demo
 
@@ -43,7 +48,7 @@ Open `http://localhost:8765/?demo=1`. All demo figures are synthetic. Do not ser
 2. Open `actualizar.R` in RStudio and click **Source** (not Run). Alternatively, run `source("actualizar.R")` from the project directory. The script selects the latest export by the date and time in its filename, reads that date automatically, and shows the chosen file and eligible count in the console. No weekly configuration edits are needed.
 3. To publish changed counts, upload only the generated `docs/summary.json` to the same `docs/` folder on GitHub and commit it to `main`. GitHub Pages updates the existing web address. **Never upload the CSV.**
 
-The date shown on the dashboard comes from the CSV filename, not the file modification date or the day you run the script. Keep the new export's new name; replacing an old file while retaining its old date would keep that old snapshot date. If you rerun an unchanged export, the script leaves the published summary unchanged and tells you there is nothing to upload. A malformed date/time or different files with the same export timestamp stop the import rather than silently selecting the wrong snapshot.
+The date shown on the dashboard comes from the CSV filename, not the file modification date or the day you run the script. Keep the new export's new name; replacing an old file while retaining its old date would keep that old snapshot date. If you rerun an unchanged export, the script leaves the local summary unchanged; a summary that has not yet been published still needs uploading. A malformed date/time or different files with the same export timestamp stop the import rather than silently selecting the wrong snapshot.
 
 The script also works when sourced by its full path from another working directory. It does not change RStudio's working directory. The private audit report records which local input was used; this filename is not included in the public summary.
 
@@ -53,11 +58,11 @@ The private configuration, CSV and local audit report are ignored by Git. The ou
 
 ## Privacy and publication
 
-Only files from `docs/` may be hosted. The published payload is strictly limited to country names, response totals, snapshot metadata and the counting rule. The input CSV is outside this folder and is never needed by the website. Never upload `data/`, `private/`, or `config.local.R` to a host or public repository.
+Only files from `docs/` may be hosted. The version-two payload is strictly limited to country names, response totals, snapshot metadata, the counting rule and the four approved marginal breakdowns. No IDs, timestamps for individuals, country of birth, unapproved answers or free text are included. BN must be column 66 with an empty header; unexpected column positions or categorical labels stop the import. The input CSV is outside this folder and is never needed by the website. Never upload `data/`, `private/`, or `config.local.R` to a host or public repository.
 
 The repository's `.gitignore` is a safeguard, not an access-control system: never force-add confidential files. Review the files selected for each publication. Country totals themselves are visible to permitted dashboard visitors and can be copied or saved; removing a download button cannot prevent that. The protection comes from never including individual-level data in the published files. Site authentication and the audience for real aggregates must be chosen separately from this public code repository.
 
-Small-cell suppression and protection against reconstructing small counts must be designed before adding demographic breakdowns or percentages.
+Publishing exact small cells can permit inferences when combined with other knowledge. Review the chosen publication policy with the study's data-protection lead if its requirements change.
 
 ## Validation
 
@@ -65,6 +70,7 @@ Small-cell suppression and protection against reconstructing small counts must b
 Rscript tests/test_aggregate.R
 Rscript tests/test_select_csv.R
 python3 scripts/check_release.py
+node tests/test_payload.mjs
 ```
 
 The tests use synthetic records to verify inclusion rules, test exclusions, duplicate-ID rejection, empty inputs and the separation between individual answers and published counts. The release check rejects unexpected files and unexpected fields in aggregate JSON.

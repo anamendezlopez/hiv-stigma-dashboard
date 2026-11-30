@@ -8,8 +8,8 @@
   <meta name="color-scheme" content="light">
   <title>HIV stigma study · Response monitor</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="app.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,6 +34,14 @@
       <section class="country-section" aria-labelledby="country-heading">
         <div class="section-heading"><div><p class="eyebrow" data-i18n="countryEyebrow">COUNTRY FOCUS</p><h2 id="country-heading" data-i18n="countryTitle">Your country, in view.</h2></div><div class="country-control"><label for="country" data-i18n="selectCountry">Select a country</label><select id="country"></select></div></div>
         <div class="focus-panel"><div class="focus-name"><span class="country-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="11"/><ellipse cx="14" cy="14" rx="5" ry="11"/><path d="M3 14h22M5 8h18M5 20h18"/></svg></span><div><h3 id="focus-name">—</h3><span data-i18n="focusSub">Eligible survey responses</span></div></div><div class="focus-number"><strong id="focus-count">—</strong><span data-i18n="responses">responses</span></div></div>
+      </section>
+      <section class="breakdown-section" aria-labelledby="breakdown-title">
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="breakdownEyebrow">RESPONSE PROFILE</p><h2 id="breakdown-title" data-i18n="breakdownTitle">Who is responding?</h2><p id="breakdown-scope" class="breakdown-scope"></p></div>
+          <p class="denominator-note" data-i18n="denominatorNote">Percentages use all included responses in the selected group. Missing answers are shown separately.</p>
+        </div>
+        <div id="breakdown-grid" class="breakdown-grid"></div>
+        <p class="rounding-note" data-i18n="roundingNote">Percentages are displayed to one decimal place; rounding may affect their sum.</p>
       </section>
       <section class="directory" aria-labelledby="directory-title">
         <div class="section-heading directory-heading"><div><h2 id="directory-title" data-i18n="directory">Country overview</h2><p data-i18n="directorySub">Select any country to see its response count above.</p></div><div class="table-controls"><label class="search"><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg><span class="sr-only" data-i18n="search">Search countries</span><input id="search" type="search" autocomplete="off" placeholder="Search countries" data-i18n-placeholder="search"></label><label class="sort"><span class="sr-only" data-i18n="sortLabel">Sort countries</span><select id="sort"><option value="count" data-i18n="sortCount">Most responses</option><option value="name" data-i18n="sortName">Country A–Z</option></select></label></div></div>

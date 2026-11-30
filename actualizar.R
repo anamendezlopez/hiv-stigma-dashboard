@@ -46,7 +46,8 @@ actualizar_dashboard <- function() {
     temporary <- tempfile(tmpdir = publish_directory, fileext = ".json")
     on.exit(if (file.exists(temporary)) unlink(temporary), add = TRUE)
     # Only the approved country-level summary is written to the publication folder.
-    jsonlite::write_json(result$summary, temporary, auto_unbox = TRUE, pretty = TRUE)
+    jsonlite::write_json(result$summary, temporary, auto_unbox = TRUE, pretty = TRUE,
+                         digits = NA, null = "null")
     if (!file.rename(temporary, output)) stop("No se ha podido guardar el resumen agregado.")
   }
   result$audit$input_file <- basename(selected$path)
@@ -57,7 +58,7 @@ actualizar_dashboard <- function() {
   cat("Respuestas incluidas:", result$summary$total_responses, "\n")
   if (!isTRUE(config$reviewed)) cat("PROVISIONAL: revisa las exclusiones de prueba antes de publicar.\n")
   if (unchanged) {
-    cat("Sin cambios en la fecha ni en los recuentos. No hace falta volver a subir el resumen.\n")
+    cat("El resumen local no ha cambiado. Si aún no lo has publicado, debes subir summary.json a GitHub.\n")
   } else {
     cat("Resumen actualizado:", output, "\n")
     cat("Para actualizar la web, sube solo ese summary.json a la carpeta docs de GitHub.\n")
