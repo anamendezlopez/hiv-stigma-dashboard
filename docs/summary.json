@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "data_mode": "live",
-  "snapshot_date": "2026-10-26",
-  "generated_at": "2026-11-30T19:19:36Z",
+  "snapshot_date": "2026-11-30",
+  "generated_at": "2026-11-30T19:54:22Z",
   "include_partial": false,
   "review_status": "reviewed",
-  "total_responses": 511,
-  "countries_with_responses": 4,
+  "total_responses": 1257,
+  "countries_with_responses": 8,
   "countries": [
     {
       "name": "Afghanistan",
@@ -17,12 +17,28 @@
       "responses": 1
     },
     {
+      "name": "Cameroon",
+      "responses": 1
+    },
+    {
+      "name": "Japan",
+      "responses": 6
+    },
+    {
       "name": "Switzerland",
-      "responses": 507
+      "responses": 1242
     },
     {
       "name": "Turkmenistan",
       "responses": 1
+    },
+    {
+      "name": "Uruguay",
+      "responses": 1
+    },
+    {
+      "name": "Vanuatu",
+      "responses": 3
     }
   ]
 }
