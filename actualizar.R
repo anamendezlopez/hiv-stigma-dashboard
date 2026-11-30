@@ -40,7 +40,9 @@ actualizar_dashboard <- function() {
     comparison <- result$summary
     previous$generated_at <- NULL
     comparison$generated_at <- NULL
-    unchanged <- identical(previous, comparison)
+    # JSON may read a percentage of 0 as an integer; ignore numeric storage types
+    # and insignificant serialization differences when comparing the same snapshot.
+    unchanged <- isTRUE(all.equal(previous, comparison, tolerance = 1e-12))
   }
   if (!unchanged) {
     temporary <- tempfile(tmpdir = publish_directory, fileext = ".json")

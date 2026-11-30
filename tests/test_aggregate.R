@@ -55,6 +55,9 @@ cfg$include_partial <- FALSE
 stopifnot(aggregate_responses(make_records(), cfg)$summary$total_responses == 2L)
 payload <- jsonlite::toJSON(r$summary, auto_unbox = TRUE, null = "null")
 stopifnot(!grepl("NEVER_PUBLISH|Record ID|Survey Timestamp|consent|country of birth", payload))
+round_trip <- jsonlite::fromJSON(jsonlite::toJSON(r$summary, auto_unbox = TRUE,
+  null = "null", digits = NA), simplifyVector = FALSE)
+stopifnot(isTRUE(all.equal(round_trip, r$summary, tolerance = 1e-12)))
 duplicate <- make_records(); duplicate[2, 1] <- duplicate[1, 1]
 stopifnot(inherits(try(aggregate_responses(duplicate, cfg), silent = TRUE), "try-error"))
 shifted <- make_records(); names(shifted)[66] <- "Wrong column"
