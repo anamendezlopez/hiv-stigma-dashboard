@@ -6,7 +6,7 @@ A bilingual (English/Spanish) dashboard for country focal points to monitor surv
 
 ## Published dashboard
 
-GitHub Pages is the selected host. The site address, once Pages is enabled and its build succeeds, is `https://anamendezlopez.github.io/hiv-stigma-dashboard/`.
+Published with GitHub Pages: [Live dashboard](https://anamendezlopez.github.io/hiv-stigma-dashboard/) · [Fictional portfolio demo](https://anamendezlopez.github.io/hiv-stigma-dashboard/?demo=1).
 
 To enable publication: repository **Settings → Pages → Build and deployment → Deploy from a branch → main → /docs → Save**. Only the `docs/` folder is served; the local input folder is never published. See [GitHub's publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
@@ -31,18 +31,25 @@ python3 -m http.server 8765 --directory docs --bind 127.0.0.1
 
 Open `http://localhost:8765/?demo=1`. All demo figures are synthetic. Do not serve the project root: it contains the private local input folder.
 
-## Update real counts locally
+## One-time local setup
 
 1. Open `hiv-stigma-dashboard.Rproj` in RStudio.
 2. Install the one R dependency: `install.packages("jsonlite")`.
-3. Keep the REDCap Labels CSV inside the ignored `data/` folder.
-4. Copy `config.example.R` to `config.local.R`. Set the CSV path, export date, partial-response rule, and test IDs to exclude. Review these settings before setting `reviewed = TRUE`.
-5. Run `source("actualizar.R")` in the R console.
-6. Preview the local dashboard without `?demo=1` to see the real aggregate snapshot.
+3. Copy `config.example.R` to `config.local.R`. Set the partial-response rule and test IDs to exclude. Review these settings before setting `reviewed = TRUE`. This configuration stays private.
+
+## Weekly update
+
+1. Save the new REDCap Labels CSV in the local, ignored `data/` folder. **Keep the original filename**, such as `HIVKnowledgeInHealth_DATA_LABELS_2026-11-30_0900.csv`. You can leave older exports in the folder.
+2. Open `actualizar.R` in RStudio and click **Source** (not Run). Alternatively, run `source("actualizar.R")` from the project directory. The script selects the latest export by the date and time in its filename, reads that date automatically, and shows the chosen file and eligible count in the console. No weekly configuration edits are needed.
+3. To publish changed counts, upload only the generated `docs/summary.json` to the same `docs/` folder on GitHub and commit it to `main`. GitHub Pages updates the existing web address. **Never upload the CSV.**
+
+The date shown on the dashboard comes from the CSV filename, not the file modification date or the day you run the script. Keep the new export's new name; replacing an old file while retaining its old date would keep that old snapshot date. If you rerun an unchanged export, the script leaves the published summary unchanged and tells you there is nothing to upload. A malformed date/time or different files with the same export timestamp stop the import rather than silently selecting the wrong snapshot.
+
+The script also works when sourced by its full path from another working directory. It does not change RStudio's working directory. The private audit report records which local input was used; this filename is not included in the public summary.
 
 The CSV requires the Labels columns `Record ID`, `Do you accept to participate in this survey?`, `3. In what country do you work?`, and `Complete?`. The import requires consent (`Yes`), a recorded work country, and a unique nonempty Record ID. Tests are excluded by configured IDs. Partial responses are counted only when configured. Repeating/longitudinal exports are rejected when IDs repeat; they need explicit record selection rules.
 
-The private configuration, CSV and local audit report are ignored by Git. The output `docs/summary.json` contains only the approved aggregate snapshot and is intended for publication. Updating a CSV changes no hosted site automatically: review the generated counts, run the validation commands below, then commit/upload only `docs/summary.json` to the same path in the repository. GitHub Pages republishes it after the update. Never upload the original CSV. The fictional demo remains available through `?demo=1`.
+The private configuration, CSV and local audit report are ignored by Git. The output `docs/summary.json` contains only the approved aggregate snapshot and is intended for publication. Saving a CSV or clicking Source does not upload anything. The fictional demo remains available through `?demo=1`.
 
 ## Privacy and publication
 
@@ -56,6 +63,7 @@ Small-cell suppression and protection against reconstructing small counts must b
 
 ```bash
 Rscript tests/test_aggregate.R
+Rscript tests/test_select_csv.R
 python3 scripts/check_release.py
 ```
 
