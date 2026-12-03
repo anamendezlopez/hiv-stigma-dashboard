@@ -14,6 +14,8 @@ make_records <- function() {
   x[[9]] <- c("Doctor", "Nurse", "Doctor", "Nurse", "Management", "", "Doctor")
   x[[10]] <- c("Hospital", "Primary care centre / GP clinic", rep("Hospital", 5))
   x[[11]] <- rep("NEVER_PUBLISH_INDIVIDUAL_ANSWERS", 7)
+  names(x)[12] <- breakdown_spec()$hiv_care$field
+  x[[12]] <- c("Yes, currently", "No", "No", "No", "Yes, more than 5 years ago", "", "No")
   x[[66]] <- c("FR", "EN", "EN", "FR", "FR", "", "DE")
   x[[67]] <- c("Complete", "Incomplete", rep("Complete", 5))
   x
@@ -30,6 +32,9 @@ stopifnot(r$summary$country_question == 3L,
   r$summary$countries[[3]]$responses == 2L, # Spain: includes one partial.
   r$summary$countries[[2]]$responses == 0L) # Italy: birth country only, zero work-country responses.
 global <- r$summary$breakdowns
+stopifnot(get_category(global$hiv_care, "Yes, currently")$count == 1L,
+  get_category(global$hiv_care, "__missing__")$count == 1L,
+  abs(get_category(global$hiv_care, "No")$percentage - 100 / 3) < 1e-10)
 stopifnot(get_category(global$gender, "Female")$count == 2L,
   abs(get_category(global$gender, "Female")$percentage - 200 / 3) < 1e-10,
   get_category(global$role, "__missing__")$count == 1L,
@@ -65,6 +70,8 @@ stopifnot(inherits(try(aggregate_responses(shifted, cfg), silent = TRUE), "try-e
 free_text <- make_records(); free_text[1, 9] <- "DO_NOT_PUBLISH_PERSONAL_TEXT"
 stopifnot(inherits(try(aggregate_responses(free_text, cfg), silent = TRUE), "try-error"))
 free_text <- make_records(); free_text[1, 66] <- "DO_NOT_PUBLISH_PERSONAL_TEXT"
+stopifnot(inherits(try(aggregate_responses(free_text, cfg), silent = TRUE), "try-error"))
+free_text <- make_records(); free_text[1, 12] <- "DO_NOT_PUBLISH_PERSONAL_TEXT"
 stopifnot(inherits(try(aggregate_responses(free_text, cfg), silent = TRUE), "try-error"))
 empty <- make_records()[FALSE, ]
 stopifnot(aggregate_responses(empty, cfg)$summary$total_responses == 0L)

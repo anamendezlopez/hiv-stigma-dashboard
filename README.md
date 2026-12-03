@@ -1,6 +1,6 @@
 # HIV stigma study · Country response monitor
 
-A bilingual (English/Spanish) dashboard for country focal points to monitor survey participation. An R script processes a REDCap **Labels CSV locally** and exports approved aggregate counts and percentages. The browser never receives individual records.
+A multilingual (English, Spanish, French and Arabic) dashboard for country focal points to monitor survey participation. An R script processes a REDCap **Labels CSV locally** and exports approved aggregate counts and percentages. The browser never receives individual records.
 
 **This public repository contains code, a fictional demonstration and an approved country-level count snapshot. It contains no individual participant records or survey answers.**
 
@@ -15,16 +15,18 @@ To enable publication: repository **Settings → Pages → Build and deployment 
 - Total eligible responses and number of countries with responses.
 - Country selector, searchable country table and count-based sorting.
 - Country means **Q3, country where the participant works**, not Q4, country of birth.
-- Counts and percentages for questionnaire language (unnamed column BN/66), gender (Q2), current role (Q5) and type of health facility (Q6).
-- The four breakdowns update for the selected country and for **All countries**.
+- Counts and percentages for questionnaire language (unnamed column BN/66), gender (Q2), current role (Q5) type of health facility (Q6), and experience working in HIV care (Q8).
+- The five breakdowns update for the selected country and for **All countries**.
 - Explicit export date and counting rule; manual updates with R.
 - Optional country roster to show countries with zero responses.
-- Responsive layout, keyboard access and English/Spanish interface.
+- Responsive layout, keyboard access and English, Spanish, French and Arabic interfaces. Arabic uses right-to-left layout.
 - No individual records or data download feature.
 
 Percentages use all included respondents in the selected group as the denominator, including an explicit **No response** category. The all-country distributions are calculated from all eligible records, not by averaging country percentages. Stored percentages retain precision; the interface displays one decimal place. Category counts sum to the group total; displayed percentages may differ slightly from 100% due to rounding.
 
 The coordinator explicitly selected publication of all exact aggregate counts, including cells smaller than five. No small-cell suppression is applied. These are separate marginal tables; the dashboard offers no cross-tabulation between demographic variables. This choice is not a certification of anonymisation or GDPR compliance.
+
+Use the language selector to switch interfaces, or link directly to [French](https://anamendezlopez.github.io/hiv-stigma-dashboard/?lang=fr) or [Arabic](https://anamendezlopez.github.io/hiv-stigma-dashboard/?lang=ar). The questionnaire-language breakdown describes the language used to answer the survey; it is separate from the dashboard interface language. Questionnaire language stays last, after Q8.
 
 ## Try the fictional demo
 
@@ -58,7 +60,7 @@ The private configuration, CSV and local audit report are ignored by Git. The ou
 
 ## Privacy and publication
 
-Only files from `docs/` may be hosted. The version-two payload is strictly limited to country names, response totals, snapshot metadata, the counting rule and the four approved marginal breakdowns. No IDs, timestamps for individuals, country of birth, unapproved answers or free text are included. BN must be column 66 with an empty header; unexpected column positions or categorical labels stop the import. The input CSV is outside this folder and is never needed by the website. Never upload `data/`, `private/`, or `config.local.R` to a host or public repository.
+Only files from `docs/` may be hosted. The version-three payload is strictly limited to country names, response totals, snapshot metadata, the counting rule and the five approved marginal breakdowns. No IDs, timestamps for individuals, country of birth, unapproved answers or free text are included. BN must be column 66 with an empty header; unexpected column positions or categorical labels stop the import. The input CSV is outside this folder and is never needed by the website. Never upload `data/`, `private/`, or `config.local.R` to a host or public repository.
 
 The repository's `.gitignore` is a safeguard, not an access-control system: never force-add confidential files. Review the files selected for each publication. Country totals themselves are visible to permitted dashboard visitors and can be copied or saved; removing a download button cannot prevent that. The protection comes from never including individual-level data in the published files. Site authentication and the audience for real aggregates must be chosen separately from this public code repository.
 

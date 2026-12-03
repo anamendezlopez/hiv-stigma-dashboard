@@ -2,6 +2,9 @@
 breakdown_spec <- function() {
   list(
     language = list(field = "questionnaire_language", categories = NULL),
+    hiv_care = list(field = "8. Have you ever worked in a clinic or department that specialises in HIV care and treatment?",
+      categories = c("Yes, currently", "Yes, within the last 5 years (although not currently)",
+        "Yes, more than 5 years ago", "No")),
     gender = list(field = "2. What is your gender?",
       categories = c("Female", "Male", "Non-binary", "Prefer not to say")),
     role = list(field = "5. What is your current role?Please select your main role.",
@@ -32,7 +35,7 @@ aggregate_responses <- function(records, config, mode = "live") {
   core <- c("Record ID", "Do you accept to participate in this survey?",
             "3. In what country do you work?", "Complete?")
   specification <- breakdown_spec()
-  fields <- c(core, vapply(specification[c("gender", "role", "facility")], function(x) x$field, character(1)))
+  fields <- c(core, vapply(specification[c("gender", "role", "facility", "hiv_care")], function(x) x$field, character(1)))
   if (!all(fields %in% names(records))) {
     stop("Missing required REDCap Labels columns. Use the Labels CSV export.")
   }
@@ -86,7 +89,7 @@ aggregate_responses <- function(records, config, mode = "live") {
     group <- included[included[[core[3]]] == name, , drop = FALSE]
     list(name = name, responses = as.integer(nrow(group)), breakdowns = make_breakdowns(group))
   })
-  summary <- list(schema_version = 2L, data_mode = mode,
+  summary <- list(schema_version = 3L, data_mode = mode,
     snapshot_date = format(date, "%Y-%m-%d"),
     generated_at = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
     include_partial = config$include_partial,

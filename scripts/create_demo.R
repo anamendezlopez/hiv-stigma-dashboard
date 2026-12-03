@@ -18,6 +18,8 @@ records[[6]] <- rep(c(rep("Female", 9), rep("Male", 7), "Non-binary", "Prefer no
 records[[7]] <- rep(countries, counts)
 records[[9]] <- rep(c(spec$role$categories, rep("Nurse", 5), rep("Doctor", 3), ""), length.out = n)
 records[[10]] <- rep(c(rep("Hospital", 7), spec$facility$categories, ""), length.out = n)
+names(records)[12] <- spec$hiv_care$field
+records[[12]] <- rep(c(spec$hiv_care$categories, "No", "No", ""), length.out = n)
 records[[66]] <- rep(c(rep("EN", 5), rep("FR", 4), rep("DE", 3), "ES", "IT", ""), length.out = n)
 records[[67]] <- "Complete"
 config <- list(snapshot_date = "2026-11-30", include_partial = TRUE,

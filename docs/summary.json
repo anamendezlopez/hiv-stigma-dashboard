@@ -1,8 +1,8 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "data_mode": "live",
   "snapshot_date": "2026-12-03",
-  "generated_at": "2026-12-03T10:44:02Z",
+  "generated_at": "2026-12-03T15:10:46Z",
   "include_partial": false,
   "review_status": "reviewed",
   "country_question": 3,
@@ -71,6 +71,36 @@
           "category": "__missing__",
           "count": 89,
           "percentage": 5.63291139240506
+        }
+      ]
+    },
+    "hiv_care": {
+      "denominator": 1580,
+      "categories": [
+        {
+          "category": "Yes, currently",
+          "count": 181,
+          "percentage": 11.4556962025316
+        },
+        {
+          "category": "Yes, within the last 5 years (although not currently)",
+          "count": 56,
+          "percentage": 3.54430379746835
+        },
+        {
+          "category": "Yes, more than 5 years ago",
+          "count": 84,
+          "percentage": 5.31645569620253
+        },
+        {
+          "category": "No",
+          "count": 1252,
+          "percentage": 79.2405063291139
+        },
+        {
+          "category": "__missing__",
+          "count": 7,
+          "percentage": 0.443037974683544
         }
       ]
     },
@@ -275,6 +305,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 1,
           "categories": [
@@ -466,6 +526,36 @@
             },
             {
               "category": "MG",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 2,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 2,
+              "percentage": 100
+            },
+            {
+              "category": "No",
               "count": 0,
               "percentage": 0
             },
@@ -677,6 +767,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 2,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 1,
+              "percentage": 50
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 1,
+              "percentage": 50
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 2,
           "categories": [
@@ -878,6 +998,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 1,
           "categories": [
@@ -1071,6 +1221,36 @@
               "category": "MG",
               "count": 0,
               "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 2,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 2,
+              "percentage": 100
             },
             {
               "category": "__missing__",
@@ -1280,6 +1460,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 1,
           "categories": [
@@ -1481,6 +1691,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 22,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 9,
+              "percentage": 40.9090909090909
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 1,
+              "percentage": 4.54545454545455
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 12,
+              "percentage": 54.5454545454545
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 22,
           "categories": [
@@ -1672,6 +1912,36 @@
             },
             {
               "category": "MG",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
               "count": 0,
               "percentage": 0
             },
@@ -1883,6 +2153,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 58,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 17,
+              "percentage": 29.3103448275862
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 5,
+              "percentage": 8.62068965517241
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 6,
+              "percentage": 10.3448275862069
+            },
+            {
+              "category": "No",
+              "count": 30,
+              "percentage": 51.7241379310345
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 58,
           "categories": [
@@ -2084,6 +2384,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 115,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 59,
+              "percentage": 51.304347826087
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 3,
+              "percentage": 2.60869565217391
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 4,
+              "percentage": 3.47826086956522
+            },
+            {
+              "category": "No",
+              "count": 47,
+              "percentage": 40.8695652173913
+            },
+            {
+              "category": "__missing__",
+              "count": 2,
+              "percentage": 1.73913043478261
+            }
+          ]
+        },
         "gender": {
           "denominator": 115,
           "categories": [
@@ -2277,6 +2607,36 @@
               "category": "MG",
               "count": 0,
               "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 23,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 3,
+              "percentage": 13.0434782608696
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 1,
+              "percentage": 4.34782608695652
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 19,
+              "percentage": 82.6086956521739
             },
             {
               "category": "__missing__",
@@ -2486,6 +2846,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 56,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 18,
+              "percentage": 32.1428571428571
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 11,
+              "percentage": 19.6428571428571
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 5,
+              "percentage": 8.92857142857143
+            },
+            {
+              "category": "No",
+              "count": 21,
+              "percentage": 37.5
+            },
+            {
+              "category": "__missing__",
+              "count": 1,
+              "percentage": 1.78571428571429
+            }
+          ]
+        },
         "gender": {
           "denominator": 56,
           "categories": [
@@ -2677,6 +3067,36 @@
             },
             {
               "category": "MG",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "No",
               "count": 0,
               "percentage": 0
             },
@@ -2888,6 +3308,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 15,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 6,
+              "percentage": 40
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 3,
+              "percentage": 20
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 1,
+              "percentage": 6.66666666666667
+            },
+            {
+              "category": "No",
+              "count": 5,
+              "percentage": 33.3333333333333
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 15,
           "categories": [
@@ -3089,6 +3539,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 1262,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 64,
+              "percentage": 5.07131537242472
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 30,
+              "percentage": 2.37717908082409
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 63,
+              "percentage": 4.99207606973059
+            },
+            {
+              "category": "No",
+              "count": 1101,
+              "percentage": 87.2424722662441
+            },
+            {
+              "category": "__missing__",
+              "count": 4,
+              "percentage": 0.316957210776545
+            }
+          ]
+        },
         "gender": {
           "denominator": 1262,
           "categories": [
@@ -3282,6 +3762,36 @@
               "category": "MG",
               "count": 0,
               "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 1,
+              "percentage": 100
             },
             {
               "category": "__missing__",
@@ -3491,6 +4001,36 @@
             }
           ]
         },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
         "gender": {
           "denominator": 1,
           "categories": [
@@ -3682,6 +4222,36 @@
             },
             {
               "category": "MG",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 1,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 1,
+              "percentage": 100
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "category": "No",
               "count": 0,
               "percentage": 0
             },
@@ -3885,6 +4455,36 @@
               "category": "MG",
               "count": 0,
               "percentage": 0
+            },
+            {
+              "category": "__missing__",
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "hiv_care": {
+          "denominator": 15,
+          "categories": [
+            {
+              "category": "Yes, currently",
+              "count": 2,
+              "percentage": 13.3333333333333
+            },
+            {
+              "category": "Yes, within the last 5 years (although not currently)",
+              "count": 2,
+              "percentage": 13.3333333333333
+            },
+            {
+              "category": "Yes, more than 5 years ago",
+              "count": 2,
+              "percentage": 13.3333333333333
+            },
+            {
+              "category": "No",
+              "count": 9,
+              "percentage": 60
             },
             {
               "category": "__missing__",

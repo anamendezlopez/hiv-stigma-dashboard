@@ -13,8 +13,9 @@ assert actual <= allowed_files, f'Unexpected publication files: {actual - allowe
 assert not any(p.is_symlink() or p.is_dir() for p in dist.iterdir()), 'No linked files or subdirectories allowed'
 keys = {'schema_version', 'data_mode', 'snapshot_date', 'generated_at', 'include_partial',
         'review_status', 'country_question', 'total_responses', 'countries_with_responses', 'breakdowns', 'countries'}
-variables = {'language', 'gender', 'role', 'facility'}
+variables = {'language', 'gender', 'role', 'facility', 'hiv_care'}
 allowed_categories = {
+    'hiv_care': {'Yes, currently', 'Yes, within the last 5 years (although not currently)', 'Yes, more than 5 years ago', 'No'},
     'gender': {'Female', 'Male', 'Non-binary', 'Prefer not to say'},
     'role': {'Doctor', 'Nurse', 'Midwife', 'Allied health professional',
              'Dental professional (dentist, dental assistant, hygienist)', 'Social care/social work',
@@ -52,7 +53,7 @@ def validate_breakdowns(breakdowns, n):
         assert sum(row['count'] for row in table['categories']) == n
 def validate_report(data):
     assert set(data) == keys, 'Unexpected top-level fields'
-    assert data['schema_version'] == 2 and data['country_question'] == 3
+    assert data['schema_version'] == 3 and data['country_question'] == 3
     assert data['data_mode'] in {'demo', 'live'}
     assert data['review_status'] in {'provisional', 'reviewed'}
     assert type(data['include_partial']) is bool
@@ -85,4 +86,4 @@ for path in dist.glob('*.json'):
     validate_report(data)
     if path.name == 'demo.json':
         assert data['data_mode'] == 'demo', 'Portfolio demo must be synthetic'
-print('Release checked: only approved static files and the four approved marginal breakdowns.')
+print('Release checked: only approved static files and the five approved marginal breakdowns.')
